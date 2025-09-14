@@ -1,0 +1,8 @@
+{
+  "name": "Samadhan – Unified Community App",
+  "description": "A prototype application for citizens to raise and track community complaints, and for administrators to manage and resolve them. Features include complaint submission with photos and voice-to-text, status tracking, admin dashboards, and insightful analytics.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
